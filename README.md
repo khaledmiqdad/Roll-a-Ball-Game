@@ -74,9 +74,9 @@ This game was created while learning Unity and C# as part of my game development
 
 \## 👤 Developer
 
-\*\*Preet Deshbhratar\*\*  
+\*\*Khaled Miqdad\*\*  
 
-GitHub: https://github.com/IdleAgent
+GitHub: https://github.com/khaledmiqdad
 
 
 
